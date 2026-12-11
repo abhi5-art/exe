@@ -16,7 +16,7 @@ python -m pip install --upgrade pip
 # 6. Install Jupyter Notebook and all required libraries
 pip install jupyter notebook pandas numpy matplotlib seaborn scikit-learn scipy openpyxl xlrd
 
-###############
+
 
 
 
